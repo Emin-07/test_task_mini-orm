@@ -1,0 +1,177 @@
+{
+    "operators": [
+        {
+            "id": 1,
+            "name": "Maria Ivanova",
+            "is_active": true,
+            "max_load": 10
+        },
+        {
+            "id": 2,
+            "name": "Ivan Petrov",
+            "is_active": true,
+            "max_load": 15
+        },
+        {
+            "id": 3,
+            "name": "Alexey Sidorov",
+            "is_active": false,
+            "max_load": 8
+        },
+        {
+            "id": 4,
+            "name": "Elena Volkova",
+            "is_active": true,
+            "max_load": 12
+        }
+    ],
+    "channels": [
+        {
+            "id": 1,
+            "name": "Telegram Support Bot"
+        },
+        {
+            "id": 2,
+            "name": "WhatsApp Business"
+        },
+        {
+            "id": 3,
+            "name": "Live Chat"
+        },
+        {
+            "id": 4,
+            "name": "Facebook Messenger"
+        }
+    ],
+    "operator_channel_weights": [
+        {
+            "id": 1,
+            "operator_id": 1,
+            "channel_id": 1,
+            "weight": 30
+        },
+        {
+            "id": 2,
+            "operator_id": 2,
+            "channel_id": 1,
+            "weight": 50
+        },
+        {
+            "id": 3,
+            "operator_id": 4,
+            "channel_id": 1,
+            "weight": 20
+        },
+        {
+            "id": 4,
+            "operator_id": 1,
+            "channel_id": 2,
+            "weight": 40
+        },
+        {
+            "id": 5,
+            "operator_id": 2,
+            "channel_id": 2,
+            "weight": 60
+        },
+        {
+            "id": 6,
+            "operator_id": 3,
+            "channel_id": 3,
+            "weight": 100
+        },
+        {
+            "id": 7,
+            "operator_id": 4,
+            "channel_id": 4,
+            "weight": 100
+        }
+    ],
+    "clients": [
+        {
+            "id": 1,
+            "email": "john.doe@example.com"
+        },
+        {
+            "id": 2,
+            "email": "alice.smith@example.com"
+        },
+        {
+            "id": 3,
+            "email": "bob.johnson@example.com"
+        },
+        {
+            "id": 4,
+            "email": "carol.williams@example.com"
+        },
+        {
+            "id": 5,
+            "email": "david.brown@example.com"
+        }
+    ],
+    "contacts": [
+        {
+            "id": 1,
+            "timestamp": "2024-01-12",
+            "client_id": 1,
+            "channel_id": 1,
+            "assigned_operator_id": 1,
+            "status": "assigned",
+            "content": "Hello, I have a question about my order #12345"
+        },
+        {
+            "id": 2,
+            "timestamp": "2024-11-15",
+            "client_id": 2,
+            "channel_id": 1,
+            "assigned_operator_id": 2,
+            "status": "in_progress",
+            "content": "My payment failed, can you help?"
+        },
+        {
+            "id": 3,
+            "timestamp": "2012-04-01",
+            "client_id": 3,
+            "channel_id": 2,
+            "assigned_operator_id": 1,
+            "status": "resolved",
+            "content": "Thank you for your help!"
+        },
+        {
+            "id": 4,
+            "timestamp": "2025-04-19",
+            "client_id": 1,
+            "channel_id": 2,
+            "assigned_operator_id": 2,
+            "status": "assigned",
+            "content": "Follow-up question about delivery"
+        },
+        {
+            "id": 5,
+            "timestamp": "2020-01-17",
+            "client_id": 4,
+            "channel_id": 3,
+            "assigned_operator_id": null,
+            "status": "pending",
+            "content": "Website is not loading properly"
+        },
+        {
+            "id": 6,
+            "timestamp": "2022-06-26",
+            "client_id": 5,
+            "channel_id": 1,
+            "assigned_operator_id": 4,
+            "status": "assigned",
+            "content": "Need to change my shipping address"
+        },
+        {
+            "id": 7,
+            "timestamp": "2014-12-29",
+            "client_id": 2,
+            "channel_id": 4,
+            "assigned_operator_id": 4,
+            "status": "in_progress",
+            "content": "Do you have this product in stock?"
+        }
+    ]
+}
